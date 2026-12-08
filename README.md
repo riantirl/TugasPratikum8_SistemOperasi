@@ -10,7 +10,7 @@ Tugas 1. Bash Script Menggunakan Case
 
 Buat file program dan masukkan kode
 
-<img width="1280" height="573" alt="nomor satu pratikum 8" src="https://github.com/user-attachments/assets/51d3f2f3-b9da-4fe6-9333-77cb72180074" />
+<img width="1280" height="768" alt="nomor satu bener pratikum8" src="https://github.com/user-attachments/assets/65c04d78-0f25-4824-a193-a57d91212caf" />
 
 
 
